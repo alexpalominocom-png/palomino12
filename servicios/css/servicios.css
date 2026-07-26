@@ -1,0 +1,175 @@
+
+.servicios-body {
+    background-image: url(../../portada/imagenes/portada.jfif);
+     background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.servicios-overlay {
+    width: 100%;
+    max-width: 900px;
+    
+    border-radius: 12px;
+    padding: 35px 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    color: #FFFFFF;
+}
+
+.servicios-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.servicios-header h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+}
+
+.servicios-header p {
+    color: #CBD5E1;
+    font-size: 15px;
+}
+
+
+.servicios-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: #1E4620;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.servicios-tabla th {
+    background-color:  #83A277;
+    color: #CBD5E1;
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom: 2px solid #2B343B;
+}
+
+.servicios-tabla td {
+    padding: 14px 16px;
+    color: #E2E8F0;
+    font-size: 14px;
+    border-bottom: 1px solid #3A4750;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+
+.servicios-tabla tbody tr:hover td {
+    background-color: #83A277;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+
+    
+
+
+.btn-inicio-servicios {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.btn-inicio-servicios a,
+a.btn-inicio {
+    display: inline-block;
+    background-color: #1E4620 ;
+    color: #FFFFFF;          
+    text-decoration: none ;     
+    padding: 10px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+
+.btn-inicio-servicios a:hover,
+a.btn-inicio:hover {
+    background-color: #83A277; 
+     
+    transform: translateY(-2px);          
+    box-shadow: 0 4px 12px #1E4620;
+}
+
+/* RESPONSIVE DESIGN (PANTALLAS MÓVILES) */
+@media screen and (max-width: 768px) {
+    /* 1. Header flexible */
+    .main-header {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .main-nav a {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    /* 2. Contenido vertical */
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .main-content, .sidebar-aside {
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    /* 3. Galería de fotos apilada */
+    .gallery-container {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .image-card img {
+        width: 100%; /* Ajusta la imagen al ancho del celular */
+        max-width: 320px;
+        height: auto;
+    }
+
+    /* 4. Tabla scrolleable para evitar desbordes */
+    .services-card, .table-container {
+        width: 100%;
+        overflow-x: auto; /* Permite scroll horizontal dentro de la tabla si no cabe */
+        padding: 10px;
+    }
+
+    table {
+        min-width: 450px; /* Asegura que la tabla no se aplaste demasiado */
+    }
+
+    th, td {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
+
+    /* 5. Ajuste del ticker/footer */
+    .ticker-move span {
+        font-size: 16px;
+    }
+}

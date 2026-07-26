@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/contactanos.css">
+</head>
+<body class="contacto-body">
+    <div class="contacto-overlay">
+        <main class="contacto-card">
+            <h2>Contáctenos</h2>
+            <p class="contacto-desc">
+                Estamos dispuestos a atenderlos muy cordialmente, escríbanos un mensaje o comuníquese con nosotros en cualquiera de las formas que tenemos para estar en contacto.
+            </p>
+
+            <form class="contacto-form" action="#" method="post">
+                <!-- Opciones / Categorías de la guía de examen -->
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="motivo" value="reclamos">
+                        Reclamos & Quejas
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="motivo" value="dudas">
+                        Dudas & Consultas
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="motivo" value="confirmaciones">
+                        Confirmaciones
+                    </label>
+                </div>
+
+                <!-- Campos de texto -->
+                <div class="form-group">
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" id="asunto" name="asunto" placeholder="Asunto" required>
+                </div>
+
+                <div class="form-group">
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Mensaje" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar mensaje</button>
+            </form>
+
+    
+            <div class="btn-inicio-container">
+                <a href="../../index.html" class="btn-inicio">Inicio</a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
